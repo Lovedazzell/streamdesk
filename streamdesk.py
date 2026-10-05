@@ -8,6 +8,11 @@ import sys, os, json, socket, subprocess, threading, time
 import argparse, ctypes, ctypes.wintypes, traceback, logging, shutil
 import zipfile, io
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # ── Logging ──────────────────────────────────────────────────────────────────
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 LOG_FILE   = os.path.join(SCRIPT_DIR, "streamdesk.log")

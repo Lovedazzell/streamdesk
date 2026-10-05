@@ -7,6 +7,11 @@ import os
 import subprocess
 import shutil
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 REQUIRED = [
     ("pywin32",   "win32gui"),
     ("pystray",   "pystray"),
